@@ -2,7 +2,7 @@
 
 ## Figma
 
-Todo el diseño de la aplicación se encuentra en este linkg [Figma](https://www.figma.com/file/OjgE75SCivBlLQ6MsMQt2m/Kolping?type=design&mode=design&t=gShvf1Qbb5voKb7y-0)
+Todo el diseño de la aplicación se encuentra en este link [Figma](https://www.figma.com/file/OjgE75SCivBlLQ6MsMQt2m/Kolping?type=design&mode=design&t=gShvf1Qbb5voKb7y-0)
 
 ## Endpoints de la anterior integración.
 
