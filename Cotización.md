@@ -91,7 +91,7 @@ El figma es el lugar donde se encuentra el diseño de la app Kolping
 
 ### Costo nueva integración
 
-Al cambiar el sistema de kolping se requiere una integración con su nuevo sistema.
+Al cambiar el sistema de kolping, se ha agregado un nuevo costo de integración de $140,00 para adaptarnos al nuevo sistema de Kolping.
 
 |Fecha|Descripcion|monto|estado|
 |-----|-----------|-----|------|
@@ -111,6 +111,7 @@ Para facilitar el tema de pagos agregamos el monto de la integración al monto p
 Se mantienen los costos de desarrollo del contrato inicial, se agrega el monto de la nueva integración y se crea un nuevo plan de pagos.
 
 Nuevo plan de pagos.
+Hemos creado un nuevo plan de pagos para facilitar la gestión de los costos pendientes, que consta de cinco pagos de $2.000,00 cada uno.
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
