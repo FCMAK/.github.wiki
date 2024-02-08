@@ -80,7 +80,7 @@ El figma es el lugar donde se encuentra el diseño de la app Kolping
 |../../....|Integración|$140,00|✅|
 |||||
 |||||
-|SALDO||$ 140,00|||
+|SALDO||$140,00|||
 
 Para facilitar el tema de pagos agregamos el monto de la integración al monto pendiente de pago.
 
