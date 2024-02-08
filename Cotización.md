@@ -10,7 +10,7 @@ Credenciales de prueba:
 |--------|------------|
 | public@test.com| 123 |
 
-[https://kolping.servisofts.com](https://kolping.servisofts.com/)
+Demo: [https://kolping.servisofts.com](https://kolping.servisofts.com/)
 
 ## Módulos
 
