@@ -44,7 +44,7 @@ Credenciales de prueba:
 |-----|-----------|-----|------|
 |8/15/2021|Integración|$2.000,00|✅|
 |||||
-|SALDO|||$ 0,00||
+|SALDO||$0,00|||
 
 ![image](https://github.com/FCMAK/.github/assets/35882906/54d123bf-6e1a-445f-8cc6-f0de337fa3a5)
 
