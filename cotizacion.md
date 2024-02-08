@@ -51,6 +51,7 @@
 |6|1/15/2022|Etapa 2|$2.320,00	|❌|
 |7|2/15/2022|Etapa 2|$2.320,00	|❌|
 ||||||
+||||||
 |TOTAL|$ 18.560,00||||
 |TOTAL PAGADO|$ 8.700,00||||
 |SALDO|$ 9.860,00||||
@@ -68,6 +69,7 @@ El figma es el lugar donde se encuentra el diseño de la app Kolping
 |Fecha|Descripcion|monto|estado|
 |-----|-----------|-----|------|
 |../../....|Integración|$140,00|✅|
+|||||
 |||||
 |SALDO|$ 140,00||||
 
