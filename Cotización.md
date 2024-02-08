@@ -111,7 +111,8 @@ Para facilitar el tema de pagos agregamos el monto de la integración al monto p
 Se mantienen los costos de desarrollo del contrato inicial, se agrega el monto de la nueva integración y se crea un nuevo plan de pagos.
 
 Nuevo plan de pagos.
-Hemos creado un nuevo plan de pagos para facilitar la gestión de los costos pendientes, que consta de cinco pagos de $2.000,00 cada uno.
+Hemos creado un nuevo plan de tiempos y costos para facilitar la gestión de los pagos pendientes que consta de cinco pagos de $2.000,00 cada uno, siendo el primer pago el inicio de operaciones.
+Los tiempos de entrega se mantienen, finalizando el proyecto en un total de 4 meses. 
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
