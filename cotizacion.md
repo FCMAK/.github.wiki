@@ -100,5 +100,5 @@ Nuevo plan de pagos.
 |4| ../+1/.... |Pago 3|$2.000,00|⚠️|
 |5| ../+1/.... |Pago 4|$2.000,00|⚠️|
 
-
+![Screenshot from 2024-02-07 23-10-16](https://github.com/FCMAK/.github/assets/7370358/904c3b1f-7409-46bf-9e33-16dcfb29ad99)
 
