@@ -55,10 +55,24 @@
 |TOTAL PAGADO|$ 8.700,00||||
 |SALDO|$ 9.860,00||||
 
+|DESCRIPCION|MONTO|
+|-----------|-----|
+|TOTALPENDIENTE |$ 9.860,00|
 
-### Total monto pendiente $ 10.000,00
 
-### Nuevo plan de pagos
+### Costo nueva integración
+
+|Fecha|Descripcion|monto|estado|
+|-----|-----------|-----|------|
+|../../....|Integración|$140,00|✅|
+|||||
+|SALDO|$ 140,00||||
+
+### Costo desarrollo
+
+Para facilitar el tema de pagos agregamos el monto de la integración al monto pendiente de pago.
+
+Nuevo plan de pagos.
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
@@ -68,19 +82,9 @@
 |4| ../+1/.... |Pago 3|$2.000,00|⚠️|
 |5| ../+1/.... |Pago 4|$2.000,00|⚠️|
 
-
-
-
-Bienvenidos 
-
-Aquí puedes ingresar a nuestra [Wiki](https://github.com/FCMAK/.github/wiki)
-
-La Wiki es el lugar donde se encuentran todas las novedades sobre el repositorio Kolipng. 
-
+## Figma
 
 Aquí puedes ingresar a nuestro [Figma](https://www.figma.com/file/OjgE75SCivBlLQ6MsMQt2m/Kolping?type=design&node-id=0-1&mode=design&t=R4thjRCpJea4Rzo1-0)
 
 El figma es el lugar donde se encuentra el diseño de la app Kolping
 
-
-Foto de las tablas DBF que nos dieron en la anterior integracion. ( En el diagrama se observa los Medicos, Especialidades, Horarios y costos.)
