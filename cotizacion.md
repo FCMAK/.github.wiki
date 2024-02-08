@@ -45,7 +45,7 @@
 |SALDO|$ 9.860,00||||
 
 
-### Costo nueva integración $ 140.00
+- Costo integración $ 2.000,00
 
 ### TOtal monto pendiente $ 10.000,00
 
