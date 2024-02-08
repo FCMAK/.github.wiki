@@ -1,4 +1,4 @@
 # Bienvenido a la WIKI del FCMAK
 
 ## Indice
-[Visite nuestra wiki](https://github.com/FCMAK/.github/wiki/)
+1. [Costos](https://github.com/FCMAK/.github/wiki/)
