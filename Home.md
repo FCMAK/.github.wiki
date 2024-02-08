@@ -1,5 +1,5 @@
 # Bienvenido a la WIKI del FCMAK
 
 ## Indice
-2. [Diseño App](https://github.com/FCMAK/.github/wiki/App-kolping)
-1. [Costos](https://github.com/FCMAK/.github/wiki/Costos)
+1. [Diseño App](https://github.com/FCMAK/.github/wiki/App-kolping)
+2. [Costos](https://github.com/FCMAK/.github/wiki/Costos)
