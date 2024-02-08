@@ -57,8 +57,11 @@
 
 |DESCRIPCION|MONTO|
 |-----------|-----|
-|TOTALPENDIENTE |$ 9.860,00|
+|TOTAL PENDIENTE |$ 9.860,00|
 
+Aquí puedes ingresar a nuestro [Figma](https://www.figma.com/file/OjgE75SCivBlLQ6MsMQt2m/Kolping?type=design&node-id=0-1&mode=design&t=R4thjRCpJea4Rzo1-0) donde se ven los avances hasta la etapa anterior.
+
+El figma es el lugar donde se encuentra el diseño de la app Kolping
 
 ### Costo nueva integración
 
@@ -82,9 +85,5 @@ Nuevo plan de pagos.
 |4| ../+1/.... |Pago 3|$2.000,00|⚠️|
 |5| ../+1/.... |Pago 4|$2.000,00|⚠️|
 
-## Figma
 
-Aquí puedes ingresar a nuestro [Figma](https://www.figma.com/file/OjgE75SCivBlLQ6MsMQt2m/Kolping?type=design&node-id=0-1&mode=design&t=R4thjRCpJea4Rzo1-0)
-
-El figma es el lugar donde se encuentra el diseño de la app Kolping
 
