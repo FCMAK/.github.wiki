@@ -63,6 +63,7 @@ Este es el costo de la primer integración VPN - DBF.
 ### Costo desarrollo
 
 Costo del contrato pactado el año 2021.
+
 Actualmente, tenemos un saldo pendiente de $9.860,00 correspondiente al desarrollo de la aplicación Kolping del 2021.
 
 |Cuota|Fecha|Descripcion|monto|estado|
