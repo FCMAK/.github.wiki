@@ -2,5 +2,5 @@
 
 ## Indice
 - [Diseño App](https://github.com/FCMAK/.github/wiki/App-kolping)
-- [Costos](https://github.com/FCMAK/.github/wiki/Costos)
+- [Cotizacion](https://github.com/FCMAK/.github/wiki/Cotizacion)
 - [Anexos](https://github.com/FCMAK/.github/wiki/Anexos)
