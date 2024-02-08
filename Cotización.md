@@ -23,6 +23,8 @@ Demo: [https://kolping.servisofts.com](https://kolping.servisofts.com/)
 
 ### Avance
 
+Hemos completado con éxito varios módulos y funciones importantes de la aplicación, incluyendo usuarios, roles y permisos, sucursales, y funcionalidades para la farmacia, óptica y laboratorio a domicilio.
+
 * ✅ Usuarios. 
 * ✅ Roles y permisos. 
 * ✅ Sucursales.
@@ -30,6 +32,9 @@ Demo: [https://kolping.servisofts.com](https://kolping.servisofts.com/)
 * ✅ Farmacia: Cotización de recetas.
 * ✅ Óptica a domicilio: agenda cita por WhatsApp y se registra en el sistema.
 * ✅ Laboratorio a domicilio: agenda cita por WhatsApp y se registra en el sistema.
+
+Sin embargo, aún tenemos pendiente la implementación de algunos módulos críticos, como la App para rastreo de conductores y asignación de trabajos, el Sistema de puntos de fidelización, el Buzón de sugerencias y las Alertas y publicidad.
+
 * ✅ ⚠️ App para rastreo de conductores y asignación de trabajos.
 * ✅ ⚠️ Sistema de puntos de fidelización.
 * ✅ ⚠️ Buzón de sugerencias.
