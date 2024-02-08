@@ -12,6 +12,7 @@ Credenciales de prueba:
 
 Demo: [https://kolping.servisofts.com](https://kolping.servisofts.com/)
 
+
 Aquí puedes ingresar a nuestro [Figma](https://www.figma.com/file/OjgE75SCivBlLQ6MsMQt2m/Kolping?type=design&node-id=0-1&mode=design&t=R4thjRCpJea4Rzo1-0) donde se ven los avances hasta la etapa anterior.
 
 El figma es el lugar donde se encuentra el diseño de la app Kolping
