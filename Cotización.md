@@ -3,7 +3,7 @@
 ![158533819](https://github.com/FCMAK/.github/assets/7370358/90b581c9-e449-40d0-a726-40259e917bbd)
 
 
-Bienvenidos a la APP kolping, te dejamos un enlace para ingresar a la demo.
+Bienvenidos a la APP kolping, te invitamos a explorar nuestra demo a través del siguiente enlace:
 
 Credenciales de prueba: 
 | Correo | Contraseña | 
