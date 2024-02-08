@@ -33,7 +33,7 @@ Hemos completado con éxito varios módulos y funciones importantes de la aplica
 * ✅ Óptica a domicilio: agenda cita por WhatsApp y se registra en el sistema.
 * ✅ Laboratorio a domicilio: agenda cita por WhatsApp y se registra en el sistema.
 
-Sin embargo, aún tenemos pendiente la implementación de algunos módulos críticos, como la App para rastreo de conductores y asignación de trabajos, el Sistema de puntos de fidelización, el Buzón de sugerencias y las Alertas y publicidad.
+Sin embargo, aún tenemos pendiente la implementación de algunos módulos críticos, como la App para rastreo de conductores y asignación de trabajos, el Sistema de puntos de fidelización, etc.
 
 * ✅ ⚠️ App para rastreo de conductores y asignación de trabajos.
 * ✅ ⚠️ Sistema de puntos de fidelización.
@@ -63,6 +63,7 @@ Este es el costo de la primer integración VPN - DBF.
 ### Costo desarrollo
 
 Costo del contrato pactado el año 2021.
+Actualmente, tenemos un saldo pendiente de $9.860,00 correspondiente al desarrollo de la aplicación Kolping del 2021.
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
