@@ -1,11 +1,11 @@
 # Bienvenido a la WIKI del FCMAK
 
 
-Introducción:
+### Introducción:
 
 El Centro Multifuncional Adolfo Kolping se posiciona como un referente integral de servicios de salud y bienestar en su comunidad. Con una visión orientada hacia la innovación y la mejora continua, se ha propuesto el desarrollo de una aplicación móvil que potencie su alcance y eficiencia en la prestación de servicios. Esta aplicación surge como una herramienta estratégica que no solo facilitará la interacción con sus usuarios, sino que también optimizará la gestión interna de sus operaciones.
 
-Objetivos del proyecto:
+### Objetivos del proyecto:
 
 Mejorar la experiencia del usuario: El principal objetivo de la aplicación móvil es brindar a los usuarios una experiencia fluida y personalizada al acceder a los servicios del Centro Multifuncional. Desde la programación de citas hasta la realización de compras en la farmacia, la aplicación buscará simplificar cada paso del proceso, aumentando así la satisfacción del cliente.
 
