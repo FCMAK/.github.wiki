@@ -108,11 +108,9 @@ Para facilitar el tema de pagos agregamos el monto de la integración al monto p
 
 ### Costo desarrollo
 
-Se mantienen los costos de desarrollo del contrato inicial, se agrega el monto de la nueva integración y se crea un nuevo plan de pagos.
+Se mantienen los costos de desarrollo del contrato inicial, y se agrega el monto de la nueva integración y se crea un nuevo plan de pagos.
 
 Nuevo plan de pagos.
-Hemos creado un nuevo plan de tiempos y costos para facilitar la gestión de los pagos pendientes que consta de cinco pagos de $2.000,00 cada uno, siendo el primer pago el inicio de operaciones.
-Los tiempos de entrega se mantienen, finalizando el proyecto en un total de 4 meses. 
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
@@ -121,6 +119,9 @@ Los tiempos de entrega se mantienen, finalizando el proyecto en un total de 4 me
 |3| ../+1/.... |Pago 2|$2.000,00|⚠️|
 |4| ../+1/.... |Pago 3|$2.000,00|⚠️|
 |5| ../+1/.... |Pago 4|$2.000,00|⚠️|
+
+Hemos creado un nuevo plan de tiempos y costos para facilitar la gestión de los pagos pendientes que consta de cinco pagos de $2.000,00 cada uno, siendo el primer pago el inicio de operaciones.
+Los tiempos de entrega se mantienen, finalizando el proyecto en un total de 4 meses. 
 
 ![Screenshot from 2024-02-07 23-10-16](https://github.com/FCMAK/.github/assets/7370358/904c3b1f-7409-46bf-9e33-16dcfb29ad99)
 
