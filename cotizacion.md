@@ -67,7 +67,7 @@ Credenciales de prueba:
 
 |DESCRIPCION|MONTO|
 |-----------|-----|
-|TOTAL PENDIENTE |$ 9.860,00|
+|TOTAL PENDIENTE |$9.860,00|
 
 Aquí puedes ingresar a nuestro [Figma](https://www.figma.com/file/OjgE75SCivBlLQ6MsMQt2m/Kolping?type=design&node-id=0-1&mode=design&t=R4thjRCpJea4Rzo1-0) donde se ven los avances hasta la etapa anterior.
 
@@ -86,7 +86,7 @@ Para facilitar el tema de pagos agregamos el monto de la integración al monto p
 
 |DESCRIPCION|MONTO|
 |-----------|-----|
-|TOTAL PENDIENTE |$ 10.000,00|
+|TOTAL PENDIENTE |$10.000,00|
 
 ### Costo desarrollo
 
