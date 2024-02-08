@@ -6,8 +6,9 @@
 Bienvenido a la APP kolping, te dejamos un enlace para ingresar a la demo [https://kolping.servisofts.com](https://kolping.servisofts.com/).
 
 Credenciales de prueba: 
-- correo : public@test.com
-- password : 123
+| Correo | Contraseña | 
+|--------|------------|
+| public@test.com| 123 |
 
 ## Modulos
 
