@@ -10,7 +10,7 @@ Credenciales de prueba:
 |--------|------------|
 | public@test.com| 123 |
 
-## Modulos
+## Módulos
 
 ### Etiquetas
 
