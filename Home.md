@@ -3,6 +3,7 @@
 
 ## Indice
 - [Introducción](https://github.com/FCMAK/.github/wiki/Home)
+- [Objetivos del proyecto](https://github.com/FCMAK/.github/wiki/Home)
 - [Diseño App](https://github.com/FCMAK/.github/wiki/App-kolping)
 - [Cotizacion](https://github.com/FCMAK/.github/wiki/Cotizacion)
 - [Anexos](https://github.com/FCMAK/.github/wiki/Anexos)
