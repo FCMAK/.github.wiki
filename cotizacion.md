@@ -17,7 +17,7 @@ Credenciales de prueba:
 - ✅ = Módulos que se pueden desarrollar sin integración con el sistema Kolping.
 - ❗️ = Módulos que requieren implementación por parte de Kolping.
 - ⚠️ = Módulos que no estan desarrollados.
-- ♻️ = Módulos que hay que hacer nuevamente con la integracion nueva.
+- ♻️ = Módulos que hay que hacer con la integracion nueva.
 
 ### Avance
 
