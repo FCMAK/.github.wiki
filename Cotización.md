@@ -12,6 +12,10 @@ Credenciales de prueba:
 
 Demo: [https://kolping.servisofts.com](https://kolping.servisofts.com/)
 
+Aquí puedes ingresar a nuestro [Figma](https://www.figma.com/file/OjgE75SCivBlLQ6MsMQt2m/Kolping?type=design&node-id=0-1&mode=design&t=R4thjRCpJea4Rzo1-0) donde se ven los avances hasta la etapa anterior.
+
+El figma es el lugar donde se encuentra el diseño de la app Kolping
+
 ## Módulos
 
 ### Etiquetas
@@ -85,9 +89,6 @@ Actualmente, tenemos un saldo pendiente de $9.860,00 correspondiente al desarrol
 |-----------|-----|
 |TOTAL PENDIENTE |$9.860,00|
 
-Aquí puedes ingresar a nuestro [Figma](https://www.figma.com/file/OjgE75SCivBlLQ6MsMQt2m/Kolping?type=design&node-id=0-1&mode=design&t=R4thjRCpJea4Rzo1-0) donde se ven los avances hasta la etapa anterior.
-
-El figma es el lugar donde se encuentra el diseño de la app Kolping
 
 ### Costo nueva integración
 
