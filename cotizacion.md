@@ -27,8 +27,19 @@
 * ❗️ ⚠️ Pago con pasarela QR. 
 * ❗️ ⚠️ Facturación. 
 
+## Costos
 
-## Costo trato inicial
+### Costo integración
+
+|Fecha|Descripcion|monto|estado|
+|-----|-----------|-----|------|
+|8/15/2021|Integración|$2.000,00|✅|
+|||||
+|SALDO|$ 0,00||||
+
+![image](https://github.com/FCMAK/.github/assets/35882906/54d123bf-6e1a-445f-8cc6-f0de337fa3a5)
+
+### Costo desarrollo
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
@@ -45,19 +56,17 @@
 |SALDO|$ 9.860,00||||
 
 
-- Costo integración $ 2.000,00
-
-### TOtal monto pendiente $ 10.000,00
+### Total monto pendiente $ 10.000,00
 
 ### Nuevo plan de pagos
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
-|1| ../../.... |Inicio|$2.000,00	|⚠️|
-|2| ../+1/.... |Pago 1|$2.000,00	|⚠️|
-|3| ../+1/.... |Pago 2|$2.000,00	|⚠️|
-|4| ../+1/.... |Pago 3|$2.000,00	|⚠️|
-|5| ../+1/.... |Pago 4|$2.000,00	|⚠️|
+|1| ../../.... |Inicio|$2.000,00|⚠️|
+|2| ../+1/.... |Pago 1|$2.000,00|⚠️|
+|3| ../+1/.... |Pago 2|$2.000,00|⚠️|
+|4| ../+1/.... |Pago 3|$2.000,00|⚠️|
+|5| ../+1/.... |Pago 4|$2.000,00|⚠️|
 
 
 
@@ -75,4 +84,3 @@ El figma es el lugar donde se encuentra el diseño de la app Kolping
 
 
 Foto de las tablas DBF que nos dieron en la anterior integracion. ( En el diagrama se observa los Medicos, Especialidades, Horarios y costos.)
-![image](https://github.com/FCMAK/.github/assets/35882906/54d123bf-6e1a-445f-8cc6-f0de337fa3a5)
