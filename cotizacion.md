@@ -12,11 +12,14 @@ Credenciales de prueba:
 
 ## Modulos
 
+### Etiquetas
+
 - ✅ = Módulos que se pueden desarrollar sin integración con el sistema Kolping.
 - ❗️ = Módulos que requieren implementación por parte de Kolping.
 - ⚠️ = Modulos que no estan desarrollados.
 - ♻️ = Modulos que hay que hacer nuevamente con la integracion nueva.
 
+### Avance
 
 * ✅ Usuarios. 
 * ✅ Roles y permisos. 
