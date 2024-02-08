@@ -1,4 +1,4 @@
-# Bienvenido a la wiki Kolping
+# Anexos
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
