@@ -43,6 +43,8 @@ Credenciales de prueba:
 
 ### Costo integración
 
+Este es el costo de la primer integración VPN - DBF.
+
 |Fecha|Descripcion|monto|estado|
 |-----|-----------|-----|------|
 |8/15/2021|Integración|$2.000,00|✅|
@@ -52,6 +54,8 @@ Credenciales de prueba:
 ![image](https://github.com/FCMAK/.github/assets/35882906/54d123bf-6e1a-445f-8cc6-f0de337fa3a5)
 
 ### Costo desarrollo
+
+Costo del contrato pactado el año 2021.
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
@@ -78,6 +82,8 @@ El figma es el lugar donde se encuentra el diseño de la app Kolping
 
 ### Costo nueva integración
 
+Al cambiar el sistema de kolping se requiere una integración con su nuevo sistema.
+
 |Fecha|Descripcion|monto|estado|
 |-----|-----------|-----|------|
 |../../....|Integración|$140,00|✅|
@@ -92,6 +98,8 @@ Para facilitar el tema de pagos agregamos el monto de la integración al monto p
 |TOTAL PENDIENTE |$10.000,00|
 
 ### Costo desarrollo
+
+Se mantienen los costos de desarrollo del contrato inicial, se agrega el monto de la nueva integración y se crea un nuevo plan de pagos.
 
 Nuevo plan de pagos.
 
