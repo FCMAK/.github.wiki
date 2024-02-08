@@ -1,5 +1,8 @@
 # APP KOLPING
 
+![158533819](https://github.com/FCMAK/.github/assets/7370358/90b581c9-e449-40d0-a726-40259e917bbd)
+
+
 - ✅ = Módulos que se pueden desarrollar sin integración con el sistema Kolping.
 - ❗️ = Módulos que requieren implementación por parte de Kolping.
 - ⚠️ = Modulos que no estan desarrollados.
