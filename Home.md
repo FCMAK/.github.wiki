@@ -1,6 +1,12 @@
 # Bienvenido a la WIKI del FCMAK
 
 
+## Indice
+- [Introducción](https://github.com/FCMAK/.github/wiki/Home)
+- [Diseño App](https://github.com/FCMAK/.github/wiki/App-kolping)
+- [Cotizacion](https://github.com/FCMAK/.github/wiki/Cotizacion)
+- [Anexos](https://github.com/FCMAK/.github/wiki/Anexos)
+
 ### Introducción:
 
 El Centro Multifuncional Adolfo Kolping se posiciona como un referente integral de servicios de salud y bienestar en su comunidad. Con una visión orientada hacia la innovación y la mejora continua, se ha propuesto el desarrollo de una aplicación móvil que potencie su alcance y eficiencia en la prestación de servicios. Esta aplicación surge como una herramienta estratégica que no solo facilitará la interacción con sus usuarios, sino que también optimizará la gestión interna de sus operaciones.
@@ -18,7 +24,3 @@ Facilitar la integración de nuevos módulos: El proyecto contempla la incorpora
 En resumen, el desarrollo de la aplicación móvil para el Centro Multifuncional Adolfo Kolping representa un paso significativo hacia la modernización y la mejora continua de sus servicios. Con un enfoque centrado en el usuario y la eficiencia operativa, se espera fortalecer la posición del centro como un referente de excelencia en el ámbito de la salud y el bienestar en su comunidad.
 
 
-## Indice
-- [Diseño App](https://github.com/FCMAK/.github/wiki/App-kolping)
-- [Cotizacion](https://github.com/FCMAK/.github/wiki/Cotizacion)
-- [Anexos](https://github.com/FCMAK/.github/wiki/Anexos)
