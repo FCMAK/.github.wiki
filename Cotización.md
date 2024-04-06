@@ -116,14 +116,13 @@ Nuevo plan de pagos.
 
 |Cuota|Fecha|Descripcion|monto|estado|
 |-----|-----|-----------|-----|------|
-|1| ../../.... |Inicial|$2.000,00|⚠️|
-|2| ../+1/.... |Pago 1|$2.000,00|⚠️|
-|3| ../+1/.... |Pago 2|$2.000,00|⚠️|
-|4| ../+1/.... |Pago 3|$2.000,00|⚠️|
-|5| ../+1/.... |Pago 4|$2.000,00|⚠️|
+|1| ../../.... |Inicial|$2.500,00|⚠️|
+|2| ../+1/.... |Pago 1|$2.500,00|⚠️|
+|3| ../+1/.... |Pago 2|$2.500,00|⚠️|
+|4| ../+1/.... |Pago 3|$2.500,00|⚠️|
 
-Hemos creado un nuevo plan de tiempos y costos para facilitar la gestión de los pagos pendientes que consta de cinco pagos de $2.000,00 cada uno, siendo el primer pago el inicio de operaciones.
-Los tiempos de entrega se mantienen, finalizando el proyecto en un total de 4 meses. 
+Hemos creado un nuevo plan de tiempos y costos para facilitar la gestión de los pagos pendientes que consta de cinco pagos de $2.500,00 cada uno, siendo el primer pago el inicio de operaciones.
+Los tiempos de entrega se mantienen, finalizando el proyecto en un total de 3 meses. 
 
 ![Screenshot from 2024-02-07 23-10-16](https://github.com/FCMAK/.github/assets/7370358/904c3b1f-7409-46bf-9e33-16dcfb29ad99)
 
