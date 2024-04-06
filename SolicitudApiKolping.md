@@ -21,5 +21,24 @@ En este documento realizamos la solicitud formal para el acceso a las siguientes
 
 
 
+## PREPARACION
+|TAREA	|RESPONSABLE|	TIEMPO	| PAGO|
+|----|-----|------|----| 
+|Solicitar la documentación a las APIS del sistema kolping.	|Kolping	|?	|
+|Realizar el análisis y las respectivas pruebas a las APIS	|Servisofts	|3 días	|
+
+
+## PROYECTO
+|TAREA|	MES	| PAGO|
+|----|------|----| 
+|En caso de que todo este funcionando sin errores. Iniciamos Operaciones luego del pago inicial.|	INICIO	|	2500|			
+|Integración con las APIS y completar la compra desde la app.	| #1	|2500|
+|Lanzamiento a los usuarios de prueba en las tiendas IOS y Play Store, resolución de problemas (En esta etapa, valoramos y aplicaremos sus sugerencias para optimizar la calidad de la app. )|#2|	2500|
+|Lanzamiento a producción y seguimiento. ( Este mes por si algo se retrasa )	|#3	|	2500|
+
+
+La `garantia de 3 meses` incluye un seguimiento a la app y resolucion de errores que no se ayan detectado en el periodo de pruebas. ( Esta garantia no incluye la implementacion de nuevas funcionalidades. )
+
+
 ![Screenshot from 2024-02-07 23-10-16](https://github.com/FCMAK/.github/assets/7370358/904c3b1f-7409-46bf-9e33-16dcfb29ad99)
 
