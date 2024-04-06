@@ -5,11 +5,7 @@
 
 En este documento realizamos la solicitud formal para el acceso a las siguientes APIS del sistema Kolping.
 
-El figma es el lugar donde se encuentra el diseño de la app Kolping
-
-## Módulos
-
-### Etiquetas
+### APIS
 
 |API| 	DETALLE|
 |----|-----|
