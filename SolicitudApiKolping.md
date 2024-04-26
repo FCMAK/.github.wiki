@@ -13,7 +13,7 @@ En este documento realizamos la solicitud formal para el acceso a las siguientes
 |✅|Lista de sucursales	| API que retorna la lista de sucursales activas.|
 |✅|Lista de especialidades.	| API que retorna la lista de especialidades.|
 |✅|Lista de médicos	| API que retorna la lista de médicos y sus especialidades.|
-||Lista de horarios de cada medico.	| API que retorna la lista de horarios de un medico, tiene que decir en |que sucursal atiende cada horario y el costo por horario
+||Lista de horarios de cada médico.	| API que retorna la lista de horarios de un médico, tiene que decir en |que sucursal atiende cada horario y el costo por horario
 ||Lista de otros servicios por sucursal.	| API que retorna la lista de servicios por sucursal y sus costos.|
 ||Agendar un servicio	| API que permite que el cliente agende un servicio en el sistema KOLPING.|
 ||Generar cobro del servicio ( Obtener QR )	| API que retorna el QR de pagos de un servicio.|
@@ -22,7 +22,7 @@ En este documento realizamos la solicitud formal para el acceso a las siguientes
 
 
 
-## PREPARACION
+## PREPARACIÓN
 |TAREA	|RESPONSABLE|	TIEMPO	| PAGO|
 |----|-----|------|----| 
 |Solicitar la documentación a las APIS del sistema kolping.	|Kolping	|?	|
@@ -38,7 +38,7 @@ En este documento realizamos la solicitud formal para el acceso a las siguientes
 |Lanzamiento a producción y seguimiento. ( Este mes por si algo se retrasa )	|#3	|	2500|
 
 
-La `garantia de 3 meses` incluye un seguimiento a la app y resolucion de errores que no se ayan detectado en el periodo de pruebas. ( Esta garantia no incluye la implementacion de nuevas funcionalidades. )
+La `garantía de 3 meses` incluye un seguimiento a la app y resolución de errores que no se hayan detectado en el periodo de pruebas. ( Esta garantía no incluye la implementación de nuevas funcionalidades. )
 
 
 ![Screenshot from 2024-02-07 23-10-16](https://github.com/FCMAK/.github/assets/7370358/904c3b1f-7409-46bf-9e33-16dcfb29ad99)
