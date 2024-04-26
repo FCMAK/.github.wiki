@@ -9,9 +9,10 @@ En este documento realizamos la solicitud formal para el acceso a las siguientes
 
 |STATUS|API| 	DETALLE|
 |----|----|-----|
-||Lista de sucursales	| API que retorna la lista de sucursales activas.|
-||Lista de especialidades.	| API que retorna la lista de especialidades.|
-||Lista de médicos	| API que retorna la lista de médicos y sus especialidades.|
+|✅|JWT	| JSON Web token (Obtener el token de session)|
+|✅|Lista de sucursales	| API que retorna la lista de sucursales activas.|
+|✅|Lista de especialidades.	| API que retorna la lista de especialidades.|
+|✅|Lista de médicos	| API que retorna la lista de médicos y sus especialidades.|
 ||Lista de horarios de cada medico.	| API que retorna la lista de horarios de un medico, tiene que decir en |que sucursal atiende cada horario y el costo por horario
 ||Lista de otros servicios por sucursal.	| API que retorna la lista de servicios por sucursal y sus costos.|
 ||Agendar un servicio	| API que permite que el cliente agende un servicio en el sistema KOLPING.|
