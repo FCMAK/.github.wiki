@@ -13,8 +13,10 @@ En este documento realizamos la solicitud formal para el acceso a las siguientes
 |✅|Lista de sucursales	| API que retorna la lista de sucursales activas.|
 |✅|Lista de especialidades.	| API que retorna la lista de especialidades.|
 |✅|Lista de médicos	| API que retorna la lista de médicos y sus especialidades.|
-||Lista de horarios de cada médico.	| API que retorna la lista de horarios de un médico, tiene que decir en |que sucursal atiende cada horario y el costo por horario
-||Lista de otros servicios por sucursal.	| API que retorna la lista de servicios por sucursal y sus costos.|
+|✅|Lista de horarios de cada médico.	| API que retorna la lista de horarios de un médico, tiene que decir en |que sucursal atiende cada horario y el costo por horario
+|✅|Lista de otros servicios por sucursal.	| API que retorna la lista de servicios por sucursal y sus costos.|
+||Registro de paciente	| API que permite que se registre un paciente|
+||Buscar paciente que coinciden con un numero de CI	| API que permite buscar pacientes por el numero de ci.|
 ||Agendar un servicio	| API que permite que el cliente agende un servicio en el sistema KOLPING.|
 ||Generar cobro del servicio ( Obtener QR )	| API que retorna el QR de pagos de un servicio.|
 ||Consultar si el cobro fue realizado	| API que permite consultar si un servicio o una orden de pago ya fue |pagada.
