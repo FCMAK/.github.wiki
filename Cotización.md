@@ -122,7 +122,7 @@ Nuevo plan de pagos.
 |4| ../+1/.... |Pago 3|$2.500,00|⚠️|
 
 Hemos creado un nuevo plan de tiempos y costos para facilitar la gestión de los pagos pendientes que consta de cinco pagos de $2.500,00 cada uno, siendo el primer pago el inicio de operaciones.
-Los tiempos de entrega se mantienen, finalizando el proyecto en un total de 3 meses. 
+Los tiempos de entrega se mantienen, finalizando el proyecto en un total de 3 meses a partir de la finalización de la integración con todas las APIS de Kolping. 
 
 ![Screenshot from 2024-02-07 23-10-16](https://github.com/FCMAK/.github/assets/7370358/904c3b1f-7409-46bf-9e33-16dcfb29ad99)
 
