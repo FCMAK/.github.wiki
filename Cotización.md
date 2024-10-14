@@ -44,12 +44,12 @@ Sin embargo, aún tenemos pendiente la implementación de algunos módulos crít
 * ✅ ⚠️ Sistema de puntos de fidelización.
 * ✅ ⚠️ Buzón de sugerencias.
 * ✅ ⚠️ Alertas y publicidad.
-* ❗️ ♻️ Médicos, especialidades, horarios y costos.
-* ❗️ ♻️ Horarios, costos de otros servicios (Imagenología, Papanicolau, etc.).
-* ❗️ ⚠️ Agendar otros servicios y generar cobro.
-* ❗ ⚠️️ Agendar cita con especialista y generar cobro. 
+* ✅ ✅ Médicos, especialidades, horarios y costos.
+* ✅ ✅ Horarios, costos de otros servicios (Imagenología, Papanicolau, etc.).
+* ✅ ✅ Agendar otros servicios y generar cobro.
+* ✅ ✅ Agendar cita con especialista y generar cobro. 
 * ❗️ ⚠️ Pago con pasarela QR. 
-* ❗️ ⚠️ Facturación. 
+* ✅ ✅ Facturación. 
 
 ## Costos
 
