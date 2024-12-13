@@ -2,6 +2,8 @@
 
 La implementación de esta aplicación requiere un servidor configurado con Docker y acceso a Internet. Este servidor deberá cumplir con los siguientes criterios técnicos y de infraestructura:
 
+![image](https://github.com/user-attachments/assets/8ce3a0ad-eb42-483e-a67d-082a7b315e47)
+
 ---
 
 ## **Puertos Requeridos**
@@ -39,7 +41,7 @@ La implementación de esta aplicación requiere un servidor configurado con Dock
   - Espacio libre: 100 GB inicial, con expansibilidad.
   - Rendimiento: Optimizado para aplicaciones con alta concurrencia.
 
-![Servidor Avanzado](https://via.placeholder.com/400x200.png?text=Servidor+Avanzado)
+![image](https://github.com/user-attachments/assets/975aff1c-8e91-4782-8b3b-2209812c36d8)
 
 ---
 
