@@ -2,7 +2,8 @@
 
 La implementación de esta aplicación requiere un servidor configurado con Docker y acceso a Internet. Este servidor deberá cumplir con los siguientes criterios técnicos y de infraestructura:
 
-![image](https://github.com/user-attachments/assets/8ce3a0ad-eb42-483e-a67d-082a7b315e47)
+![image](https://github.com/user-attachments/assets/9c16ee17-9437-4158-850f-85afaded0a1a)
+
 
 ---
 
