@@ -32,7 +32,7 @@ La implementación de esta aplicación requiere un servidor configurado con Dock
   - Espacio libre: 100 GB.
   - Rendimiento: Ideal para aplicaciones con pocos usuarios simultáneos.
 
-![Servidor Básico](https://via.placeholder.com/400x200.png?text=Servidor+B%C3%A1sico)
+![image](https://github.com/user-attachments/assets/02349935-e53c-4e6a-9d45-a0d478857b88)
 
 ### **Servidor Avanzado (32 GB RAM)**
 
